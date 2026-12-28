@@ -1,43 +1,13 @@
-import './App.css';
-
-
-import { Header } from './components/Header/Header'
-import { Nav } from './components/Navs/Nav'
-import { About } from './components/Abouts/About'
-import { Skills } from './components/Skilbox/Skills'
-import { Service } from './components/Services/Service'
-import { Recent } from './components/RecentWork/Recent'
-import { Contact } from './components/Footer/Contact'
-
-function App() { 
+import React from 'react'
+import Header from './components/headers/Headerr'
+import Navbar from './components/nav/Navbarm'
+const App = () => {
   return (
-    <div className="App">
-
-      {/* Header */}
-      <Header/>
-
-      {/* Navmain */}
-      <Nav/>
-
-      {/* About box */}
-      <About/>
-      
-      {/* My skills */}
-      <Skills/>
-
-      {/* Services Menu */}
-      <Service/>
-
-      {/*Recent Works*/}
-      <Recent/>
-
-      {/* Contact FT */}
-      <Contact/>
-      
+    <div className='app'>
+      <Header />
+      <Navbar />
     </div>
-
-
-  );
+  )
 }
 
-export default App;
+export default App
