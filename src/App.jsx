@@ -58,11 +58,11 @@ function addBtn(item) {
         </div>
 
         <nav className='nav-links'>
-          <a href="#">Home</a>
-          <a href="#">Restaurants</a>
-          <a href="#">Categories</a>
-          <a href="#">About</a>
-          <a href="#">Contact</a>
+          <a href="/">Home</a>
+          <a href="/">Restaurants</a>
+          <a href="/">Categories</a>
+          <a href="/">About</a>
+          <a href="/">Contact</a>
         </nav>
 
         <div className='nav-right'>
@@ -171,26 +171,26 @@ function addBtn(item) {
               fast delivery right to your door.
             </p>
             <div className="footer-socials">
-              <a href="#">Instagram</a>
-              <a href="#">Facebook</a>
-              <a href="#">Telegram</a>
+              <a href="/">Instagram</a>
+              <a href="/">Facebook</a>
+              <a href="/">Telegram</a>
             </div>
           </div>
 
           <div className="footer-links">
             <h3>Explore</h3>
-            <a href="#">Home</a>
-            <a href="#">Restaurants</a>
-            <a href="#">Categories</a>
-            <a href="#">Popular Foods</a>
+            <a href="/">Home</a>
+            <a href="/">Restaurants</a>
+            <a href="/">Categories</a>
+            <a href="/">Popular Foods</a>
           </div>
 
           <div className="footer-links">
             <h3>Support</h3>
-            <a href="#">About Us</a>
-            <a href="#">Contact</a>
-            <a href="#">FAQ</a>
-            <a href="#">Privacy Policy</a>
+            <a href="/">About Us</a>
+            <a href="/">Contact</a>
+            <a href="/">FAQ</a>
+            <a href="/">Privacy Policy</a>
           </div>
 
           <div className="footer-contact">
