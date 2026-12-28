@@ -1,5 +1,4 @@
-
-  import React, { Profiler, useState } from 'react';
+  import React, { useState } from 'react';
   import { CiMenuBurger } from 'react-icons/ci';
   import {
     FiSmartphone,
@@ -172,6 +171,7 @@
 
         <main className="shop-content">
 
+          {/* Categories */}
           <section className="categories-section">
             <div className="shop-container">
               {categories.map((item, index) => (
@@ -183,6 +183,7 @@
             </div>
           </section>
 
+          {/* Featured Collections */}
           <section className="featured-section">
             <div className="shop-container">
               <div className="section-heading">
@@ -207,6 +208,7 @@
             </div>
           </section>
 
+          {/* Trending Products */}
           <section className="trending-section">
             <div className="shop-container">
               <div className="section-heading">
